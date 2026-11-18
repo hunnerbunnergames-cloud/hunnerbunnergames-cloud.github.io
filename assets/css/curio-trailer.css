@@ -1,0 +1,12 @@
+.curio-text-link{color:#ffb66e;text-underline-offset:4px}
+.curio-trailer{scroll-margin-top:90px;background:#0b1826;border-bottom:1px solid #ffffff20}
+.curio-trailer__layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,340px);gap:clamp(28px,6vw,90px);align-items:center}
+.curio-trailer h2{font-size:clamp(2rem,4vw,3.6rem);max-width:650px}
+.curio-trailer p{color:#cbd4de;max-width:580px}
+.curio-trailer__note{font-size:.9rem}
+.curio-trailer__stage{aspect-ratio:9/16;width:100%;max-width:340px;display:grid;place-items:center;padding:20px;border:1px solid #8e7543;border-radius:22px;background:radial-gradient(ellipse at 50% 30%,#304335,#091611 75%);overflow:hidden}
+.curio-trailer__stage:has(iframe){padding:0}
+.curio-trailer__stage iframe{width:100%;height:100%;border:0}
+@media(max-width:760px){.curio-trailer__layout{grid-template-columns:1fr}.curio-trailer__stage{margin-inline:auto;max-width:300px}}
+
+.curio-trailer__stage[data-art-loaded="true"]{background-image:linear-gradient(#07171255,#071712bb),var(--art-image);background-position:center;background-size:cover}
