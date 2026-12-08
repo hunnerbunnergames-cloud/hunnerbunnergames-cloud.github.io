@@ -65,8 +65,7 @@
   async function loadArtwork() {
     const artMap = {
       '.game-card__art--orchard': '/assets/art/orchard.webp.b64',
-      '.game-card__art--iron': '/assets/art/iron.webp.b64',
-      '.game-card__art--beacon': '/assets/art/beacon.webp.b64'
+      '.game-card__art--iron': '/assets/art/iron.webp.b64'
     };
     Object.entries(artMap).forEach(([selector, source]) => {
       document.querySelectorAll(selector).forEach((target) => {

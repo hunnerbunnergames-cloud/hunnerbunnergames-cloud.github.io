@@ -22,9 +22,8 @@ The approved top HunnerBunner banner is a **locked brand asset**. Do not regener
 ## Public project labels
 
 - Curio Cargo â€” HB-01 â€” featured title â€” Coming to Google Play
-- Project Orchard â€” HB-02 â€” Cozy Space Farming â€” In Development
-- Project Iron â€” HB-03 â€” Gladiatorial Action â€” In Development
-- Project Beacon â€” HB-04 â€” Creature Survival â€” In Development
+- Project Orchard â€” HB-02 â€” Cozy Space Farming â€” Future Development
+- Project Iron â€” HB-03 â€” Gladiatorial Action â€” Future Development
 
 ## Studio tagline
 

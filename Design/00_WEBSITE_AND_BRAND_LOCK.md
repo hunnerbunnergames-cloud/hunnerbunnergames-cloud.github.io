@@ -68,7 +68,7 @@ The approved homepage should follow the final mockup’s visual rhythm:
 3. Large dark/cinematic hero section.
 4. Studio hero messaging and a prominent games CTA.
 5. **Our Games** section with Curio Cargo featured more strongly than the development projects.
-6. Teaser cards for Project Orchard, Project Iron, and Project Beacon.
+6. Teaser cards for Project Orchard and Project Iron.
 7. Light/off-white **Our Story / What We Make** section with the full-body white/gray mascot.
 8. Dark structured footer.
 
@@ -115,21 +115,15 @@ The final production navigation should remain clean on desktop and collapse appr
 
 Public codename: **Project Orchard**  
 Genre: **Cozy Space Farming**  
-Status: **In Development**
+Status: **Future Development**
 
 ### Project Iron — HB-03
 
 Public codename: **Project Iron**  
 Genre: **Gladiatorial Action**  
-Status: **In Development**
+Status: **Future Development**
 
-### Project Beacon — HB-04
-
-Public codename: **Project Beacon**  
-Genre: **Creature Survival**  
-Status: **In Development**
-
-The three development projects should remain teasers rather than full product announcements. No public release dates. Their artwork can strongly reflect their own genres while the surrounding site remains recognizably HunnerBunner.
+The two future projects should remain teasers rather than full product announcements. No public release dates. Their artwork can strongly reflect their own genres while the surrounding site remains recognizably HunnerBunner.
 
 ## 7. About / studio voice
 
