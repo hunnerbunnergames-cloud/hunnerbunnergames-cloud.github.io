@@ -1,0 +1,27 @@
+.ulmora-page{background:#091522}
+.ulmora-hero{background:radial-gradient(ellipse at 75% 25%,#29222b,transparent 62%),#10151c}
+.ulmora-hero__layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(24px,5vw,64px);align-items:center}
+.ulmora-hero .eyebrow{color:#f4b374;font-size:.83rem}
+.ulmora-hero h1{font-size:clamp(3.2rem,8vw,6.2rem);margin-bottom:14px}
+.ulmora-hero .ulmora-pitch{font-size:clamp(1.15rem,2.4vw,1.5rem);color:#f5eee8}
+.ulmora-hero .ulmora-status{display:inline-block;margin:8px 0;border:1px solid #a76f47;border-radius:8px;padding:8px 12px;color:#ffcea4;font-weight:800;font-size:1rem}
+.ulmora-hero .ulmora-price{font-size:.95rem;margin-bottom:0}
+.ulmora-page figure{margin:0;min-width:0}
+.ulmora-page figure img{display:block;width:100%;height:auto;border:1px solid #4c4246;border-radius:12px;background:#13191f}
+.ulmora-page figcaption{margin-top:8px;color:#bec9d4;font-size:.9rem}
+.ulmora-page h2{font-size:clamp(1.9rem,4vw,3rem)}
+.ulmora-page h3{font-size:1.24rem}
+.ulmora-about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,5vw,58px)}
+.ulmora-about p,.ulmora-feature-grid p{color:#cfdae3;margin-top:0}
+.ulmora-feature-section{background:#141923;border-block:1px solid #3a343b}
+.ulmora-feature-grid,.ulmora-gallery{display:grid;gap:20px}
+.ulmora-feature-grid{grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;padding:0;margin-bottom:0}
+.ulmora-feature-grid li{background:#1c222d;border:1px solid #3a424f;padding:22px;border-radius:12px}
+.ulmora-feature-grid h3{color:#ffd1a7;margin-bottom:8px}
+.ulmora-feature-grid p{margin-bottom:0}
+.ulmora-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ulmora-gallery a{display:block}
+.ulmora-privacy{margin:34px 0 0}
+.ulmora-privacy a{color:#ffcea4;text-decoration:underline}
+@media(max-width:880px){.ulmora-hero__layout,.ulmora-about{grid-template-columns:1fr}.ulmora-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.ulmora-page .section{padding:44px 0}.ulmora-feature-grid,.ulmora-gallery{grid-template-columns:1fr}}
