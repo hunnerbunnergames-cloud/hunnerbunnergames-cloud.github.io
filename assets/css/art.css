@@ -32,7 +32,7 @@
 
 .game-card__art--aetherune:before{background-image:url("/assets/art/aetherune-hero.webp")!important;background-size:cover;background-position:center}
 .game-card__art--loaded:before{background-image:url("/assets/art/loaded-wagons.webp")!important;background-size:cover;background-position:center}
-.game-card__art--seasonweaver:before{background-image:url("/assets/art/seasonweaver-card.webp");background-size:cover;background-position:center}
+.game-card__art--seasonweaver:before{background-image:url("/assets/art/seasonweaver-hero.webp");background-size:cover;background-position:center}
 .game-card__art--seasonweaver:after{content:""}
 .game-card__art--ulmora:before{background-image:url("/assets/art/ulmora-card.webp");background-size:cover;background-position:center}
 .game-card__art--ulmora:after{content:""}
