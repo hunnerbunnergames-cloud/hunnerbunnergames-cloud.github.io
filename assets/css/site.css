@@ -73,3 +73,5 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent2);outline-of
 .privacy-policy-content li{color:#3d4854;margin:.45rem 0}
 .privacy-policy-content a{color:#b84c0d;font-weight:750;text-underline-offset:3px;overflow-wrap:anywhere}
 @media(max-width:760px){.privacy-policy-content{font-size:16px}.privacy-policy-section{padding-top:40px}.privacy-policy-hero{padding-bottom:44px}}
+/* Add to the end of /assets/css/site.css: keeps eight nav items on one line on small laptops. */
+@media(min-width:761px) and (max-width:1180px){.site-nav{gap:16px}.site-nav a{font-size:.74rem;letter-spacing:.06em;white-space:nowrap}.nav-cta{padding-inline:12px!important}}
